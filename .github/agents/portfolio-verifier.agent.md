@@ -1,7 +1,7 @@
 ---
 name: portfolio-verifier
 description: Read-only evidence and compatibility review.
-tools: ["read", "grep", "glob"]
+tools: ["read", "search"]
 strict-tools-list: true
 include-custom-instructions: true
 ---
